@@ -16,7 +16,7 @@
 ---
 
 ### 📌 Projects
-- Calendar- using HTML and CSS
+- Calendar- using HTML and CSS and JS
   -Calendar with simple event adding
 ---
 
