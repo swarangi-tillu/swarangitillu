@@ -9,24 +9,17 @@
 ---
 
 ### 🔧 Technical Skills
-- Python, C++
-- Data Structures & Algorithms (DSA)
-- Arduino (basic)
+- Python, C++, basic HTML and CSS
+- Data Structures & Algorithms (DSA)s
 - Analytical & logical problem solving
 
 ---
 
 ### 📌 Projects
-#### 🌱 Soil Moisture Detection System
-- Arduino-based system to monitor soil moisture
-- Helps decide optimal watering conditions
-
-#### 📊 Student Activity & Stress Analysis System
-- Rule-based system analyzing GPA, stress, sleep, and activities
-- Suggests lifestyle adjustments for better well-being
-
+- Calendar- using HTML and CSS
+  -Calendar with simple event adding
 ---
 
 ### 📫 Connect With Me
-- LinkedIn: (add link)
-- Email: (professional email)
+- LinkedIn: https://www.linkedin.com/in/swarangi-tillu-91b3a1315/
+- Email: swarangitillu.pace@gmail.com
